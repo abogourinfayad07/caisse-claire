@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="fr" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Caisse Claire — La caisse simple des petits commerçants</title>
+    <meta
+      name="description"
+      content="Ventes, dépenses, crédits clients, épargne et clôture de caisse. Caisse Claire montre où part votre argent. Hors ligne, sans publicité, compte de sauvegarde optionnel."
+    />
+    <meta name="theme-color" content="#0E7C66" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:title" content="Caisse Claire — Sachez enfin où part votre argent" />
+    <meta
+      property="og:description"
+      content="La caisse simple et honnête des petits commerçants : ventes, dépenses, crédits clients, épargne, clôture. Hors ligne ; compte de sauvegarde facultatif."
+    />
+    <meta property="og:image" content="assets/feature-graphic.png" />
+    <link rel="icon" href="assets/favicon.png" sizes="64x64" />
+    <link rel="apple-touch-icon" href="assets/icon.png" />
+    <link rel="preload" as="image" href="assets/accueil.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.replace('no-js', 'js');
+    </script>
+  </head>
+  <body>
+    <svg class="svg-defs" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-bolt" viewBox="0 0 24 24">
+          <path d="M13 2 4.5 13.5H11l-1 8.5 8.5-11.5H12l1-8.5Z" />
+        </symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24">
+          <path d="M12 3a9 9 0 1 0 9 9" />
+          <path d="M21 12A9 9 0 0 0 12 3v9h9Z" />
+        </symbol>
+        <symbol id="i-users" viewBox="0 0 24 24">
+          <circle cx="9" cy="8" r="3.2" />
+          <path d="M3 20c0-3.2 2.7-5.5 6-5.5s6 2.3 6 5.5" />
+          <path d="M16 5.2a3.2 3.2 0 0 1 0 5.9M17.5 14.9c2 .7 3.5 2.4 3.5 4.6" />
+        </symbol>
+        <symbol id="i-scale" viewBox="0 0 24 24">
+          <path d="M12 3v18M7.5 7.5h9M5 21h14" />
+          <path d="M7.5 7.5 4 15a3.8 3.8 0 0 0 7 0l-3.5-7.5ZM16.5 7.5 13 15a3.8 3.8 0 0 0 7 0l-3.5-7.5Z" />
+        </symbol>
+        <symbol id="i-drop" viewBox="0 0 24 24">
+          <path d="M12 3s6.5 7 6.5 10.5a6.5 6.5 0 0 1-13 0C5.5 10 12 3 12 3Z" />
+        </symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24">
+          <path d="m12 3 8 3v6c0 4.6-3.4 8.4-8 9-4.6-.6-8-4.4-8-9V6l8-3Z" />
+          <path d="m9 11.5 2 2 4-4" />
+        </symbol>
+        <symbol id="i-check" viewBox="0 0 24 24">
+          <path d="m4.5 12.5 5 5 10-11" />
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+          <path d="M4 12h15M13 6l6 6-6 6" />
+        </symbol>
+        <symbol id="i-down" viewBox="0 0 24 24">
+          <path d="M12 4v15M6 13l6 6 6-6" />
+        </symbol>
+        <symbol id="i-play" viewBox="0 0 24 24">
+          <path d="M7 4.5v15l13-7.5L7 4.5Z" />
+        </symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24">
+          <rect x="4.5" y="10" width="15" height="10.5" rx="2.5" />
+          <path d="M8 10V7.5a4 4 0 0 1 8 0V10M12 14.5v2.5" />
+        </symbol>
+        <symbol id="i-offline" viewBox="0 0 24 24">
+          <path d="M3 3l18 18" />
+          <path d="M8.5 8.7A11 11 0 0 1 12 8c4 0 7 2.2 8.5 3.6M5.5 11.6A11 11 0 0 1 8 10M9 15a4.5 4.5 0 0 1 6 .5" />
+          <circle cx="12" cy="18.5" r=".9" />
+        </symbol>
+        <symbol id="i-trash" viewBox="0 0 24 24">
+          <path d="M4 7h16M9.5 7V4.5h5V7M6.5 7l1 13h9l1-13M10 11v5M14 11v5" />
+        </symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24">
+          <path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z" />
+        </symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24">
+          <path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.5L3.5 20.5l1.3-4.2a8.5 8.5 0 1 1 15.7-4.6Z" />
+          <path d="M9 8.5c.3 2.6 2.4 4.7 5 5 .8.1 1.3-.5 1.4-1.1l.1-.7-2-.9-.7.8a5.7 5.7 0 0 1-2-2l.8-.7-.9-2h-.8c-.6 0-1 .7-.9 1.6Z" />
+        </symbol>
+        <symbol id="i-wallet" viewBox="0 0 24 24">
+          <path d="M4 7.5A2.5 2.5 0 0 1 6.5 5H18a2 2 0 0 1 2 2v10.5a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 17.5v-10Z" />
+          <path d="M4 8h13M16 12.5h3.5" />
+          <circle cx="16.6" cy="12.5" r=".6" />
+        </symbol>
+      </defs>
+    </svg>
+
+    <a class="skip" href="#contenu">Aller au contenu</a>
+    <div class="progress" aria-hidden="true"><span></span></div>
+
+    <header class="nav" id="nav">
+      <div class="wrap nav__inner">
+        <a class="brand" href="#top" aria-label="Caisse Claire, retour en haut">
+          <img src="assets/icon.png" width="34" height="34" alt="" />
+          <span>Caisse <em>Claire</em></span>
+        </a>
+        <nav class="nav__links" id="menu" aria-label="Navigation principale">
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#bilan">Le bilan</a>
+          <a href="#credits">Crédits</a>
+          <a href="#confidentialite">Confidentialité</a>
+          <a class="btn btn--primary btn--sm" href="Caisse-Claire-1.1.0.apk" download>Télécharger l'app</a>
+        </nav>
+        <button
+          class="nav__burger"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Ouvrir le menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="contenu">
+      <section class="hero" id="top">
+        <span class="hero__glow hero__glow--1" aria-hidden="true"></span>
+        <span class="hero__glow hero__glow--2" aria-hidden="true"></span>
+
+        <div class="wrap hero__grid">
+          <div class="hero__copy">
+            <p class="kicker reveal">La caisse des petits commerçants</p>
+            <h1 class="reveal" style="--delay: 0.06s">
+              Sachez enfin
+              <span class="hl"
+                >où part<svg class="hl__line" viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M3 9.5C48 4 108 3 217 8" />
+                </svg></span
+              >
+              votre argent.
+            </h1>
+            <p class="lede reveal" style="--delay: 0.12s">
+              Ventes, dépenses, crédits clients, épargne et clôture de caisse. Caisse Claire
+              calcule votre vrai bénéfice du mois et montre les postes qui pèsent — hors
+              ligne, sans abonnement. Le compte de sauvegarde est optionnel.
+            </p>
+            <div class="hero__actions reveal" style="--delay: 0.18s">
+              <a class="btn btn--primary" href="Caisse-Claire-1.1.0.apk" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+                Télécharger l'application
+              </a>
+              <a class="btn btn--ghost" href="#fonctionnalites">
+                Voir les fonctionnalités
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
+            </div>
+            <p class="launch reveal" style="--delay: 0.2s">
+              <span class="launch__dot" aria-hidden="true"></span>
+              Version 1.1 · Android · APK 31 Mo
+            </p>
+            <ul class="trust reveal" style="--delay: 0.24s">
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> 100 % hors ligne</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Compte facultatif</li>
+              <li><svg class="icon" aria-hidden="true"><use href="#i-check" /></svg> Sans publicité</li>
+            </ul>
+          </div>
+
+          <div class="hero__visual reveal" style="--delay: 0.2s">
+            <div class="hero__phone-wrap">
+              <div class="phone">
+                <div class="phone__screen">
+                  <img
+                    src="assets/accueil.png"
+                    alt="Écran d'accueil de Caisse Claire : bénéfice du mois, encaissé et dépensé"
+                    width="1080"
+                    height="1920"
+                    data-screen
+                    class="is-active"
+                  />
+                  <img
+                    src="assets/bilan.png"
+                    alt="Écran Bilan : bénéfice, marge et répartition des dépenses"
+                    width="1080"
+                    height="1920"
+                    data-screen
+                    loading="lazy"
+                  />
+                  <img
+                    src="assets/credits.png"
+                    alt="Écran Crédits : clients qui doivent de l'argent"
+                    width="1080"
+                    height="1920"
+                    data-screen
+                    loading="lazy"
+                  />
+                </div>
+              </div>
+              <div class="phone__dots" aria-label="Changer d'aperçu">
+                <button type="button" data-dot aria-label="Afficher l'accueil" aria-current="true"></button>
+                <button type="button" data-dot aria-label="Afficher le bilan"></button>
+                <button type="button" data-dot aria-label="Afficher les crédits"></button>
+              </div>
+
+              <div class="float float--a" aria-hidden="true">
+                <span class="float__ico float__ico--green">
+                  <svg class="icon"><use href="#i-down" /></svg>
+                </span>
+                <span><strong>+ 330 DH</strong><span>Vente comptoir</span></span>
+              </div>
+              <div class="float float--b" aria-hidden="true">
+                <span class="float__ico float__ico--terra">
+                  <svg class="icon"><use href="#i-users" /></svg>
+                </span>
+                <span><strong>300 DH</strong><span>Crédit · 32 jours</span></span>
+              </div>
+              <div class="float float--c" aria-hidden="true">
+                <span class="float__ico float__ico--gold">
+                  <svg class="icon"><use href="#i-check" /></svg>
+                </span>
+                <span><strong>Écart 0 DH</strong><span>Caisse équilibrée</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>Marchandise</span><span>Loyer</span><span>Salaires</span><span>Électricité</span
+            ><span>Transport</span><span>Emballage</span><span>Banque</span><span>Dettes</span
+            ><span>Taxes</span><span>Divers</span>
+          </div>
+          <div class="marquee__group">
+            <span>Marchandise</span><span>Loyer</span><span>Salaires</span><span>Électricité</span
+            ><span>Transport</span><span>Emballage</span><span>Banque</span><span>Dettes</span
+            ><span>Taxes</span><span>Divers</span>
+          </div>
+        </div>
+      </div>
+
+      <section class="strip" aria-label="Caisse Claire en chiffres">
+        <div class="wrap strip__grid">
+          <div class="stat reveal">
+            <strong><span data-count="4">4</span></strong>
+            <span>types d'opérations : vente, dépense, crédit, remboursement</span>
+          </div>
+          <div class="stat reveal" style="--delay: 0.06s">
+            <strong><span data-count="6">6</span></strong>
+            <span>devises : dirham, euro, franc CFA, dinar, dollar</span>
+          </div>
+          <div class="stat reveal" style="--delay: 0.12s">
+            <strong><span data-count="30">30</span> j</strong>
+            <span>avant l'alerte sur un crédit client en retard</span>
+          </div>
+          <div class="stat reveal" style="--delay: 0.18s">
+            <strong><span data-count="100">100</span> %</strong>
+            <span>local : aucune donnée envoyée sur Internet</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="fonctionnalites">
+        <div class="wrap">
+          <header class="section__head reveal">
+            <p class="kicker">Ce qu'elle fait</p>
+            <h2>Tout ce qui compte, sur un seul écran.</h2>
+            <p class="lede">
+              Pas de tableur, pas de jargon comptable. Les gestes du quotidien, et les
+              chiffres qui vous disent quoi faire ensuite.
+            </p>
+          </header>
+
+          <div class="cards">
+            <article class="card reveal" style="--delay: 0.04s">
+              <div class="card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-bolt" /></svg>
+              </div>
+              <h3>Trois gestes, pas plus</h3>
+              <p>
+                Une vente, une dépense ou un crédit s'enregistre avec le clavier intégré.
+                Catégorie, mode de paiement, note : tout est à portée de pouce.
+              </p>
+            </article>
+            <article class="card reveal" style="--delay: 0.08s">
+              <div class="card__icon card__icon--gold">
+                <svg class="icon" aria-hidden="true"><use href="#i-chart" /></svg>
+              </div>
+              <h3>Un bilan que vous comprenez</h3>
+              <p>
+                Bénéfice, marge, comparaison avec la même période du mois dernier, et
+                dépenses classées par poste. Sans avoir à interpréter un tableur.
+              </p>
+            </article>
+            <article class="card reveal" style="--delay: 0.12s">
+              <div class="card__icon card__icon--terra">
+                <svg class="icon" aria-hidden="true"><use href="#i-users" /></svg>
+              </div>
+              <h3>Les crédits sous contrôle</h3>
+              <p>
+                Qui vous doit combien, depuis combien de jours. Une relance WhatsApp
+                pré-remplie, un encaissement partiel ou total, sans recalcul.
+              </p>
+            </article>
+            <article class="card reveal" style="--delay: 0.16s">
+              <div class="card__icon">
+                <svg class="icon" aria-hidden="true"><use href="#i-scale" /></svg>
+              </div>
+              <h3>La clôture sans calcul</h3>
+              <p>
+                Le montant attendu est calculé depuis la dernière clôture. Vous comptez,
+                l'écart s'affiche. L'historique garde la trace des manques.
+              </p>
+            </article>
+            <article class="card reveal" style="--delay: 0.2s">
+              <div class="card__icon card__icon--gold">
+                <svg class="icon" aria-hidden="true"><use href="#i-drop" /></svg>
+              </div>
+              <h3>Les fuites repérées</h3>
+              <p>
+                Crédits en retard, écarts de caisse cumulés, poids des dépenses
+                « Divers » : l'application montre où l'argent s'échappe vraiment.
+              </p>
+            </article>
+            <article class="card reveal" style="--delay: 0.24s">
+              <div class="card__icon card__icon--terra">
+                <svg class="icon" aria-hidden="true"><use href="#i-shield" /></svg>
+              </div>
+              <h3>Hors ligne, pour de vrai</h3>
+              <p>
+                Aucun compte, aucun serveur, aucune publicité. Vos chiffres restent dans
+                le stockage privé du téléphone et s'effacent en un geste.
+              </p>
+            </article>
+          </div>
+
+          <div class="steps">
+            <div class="step reveal" style="--delay: 0.04s">
+              <span class="step__num">01</span>
+              <h3>Enregistrez</h3>
+              <p>La vente du matin, la dépense de midi, le crédit du voisin. Deux secondes chaque fois.</p>
+            </div>
+            <div class="step reveal" style="--delay: 0.1s">
+              <span class="step__num">02</span>
+              <h3>Regardez</h3>
+              <p>Le bénéfice du mois, les postes qui pèsent, l'argent qui dort dehors.</p>
+            </div>
+            <div class="step reveal" style="--delay: 0.16s">
+              <span class="step__num">03</span>
+              <h3>Décidez</h3>
+              <p>Relancer un crédit, couper une dépense, ajuster la caisse. Avec des chiffres, pas au feeling.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split" id="bilan">
+        <div class="wrap split__grid">
+          <div class="split__copy reveal">
+            <p class="kicker">Le bilan</p>
+            <h2>Le vrai bénéfice, pas celui du carnet.</h2>
+            <p class="lede">
+              Un crédit accordé n'est pas une vente. Un remboursement, si. Caisse Claire
+              sépare ce qui est encaissé de ce qui est promis, puis vous montre la
+              répartition réelle de vos dépenses.
+            </p>
+            <div class="bars" aria-label="Exemple de répartition des dépenses d'un mois">
+              <div class="bar">
+                <span class="bar__label">Marchandise</span>
+                <span class="bar__track"><span class="bar__fill" style="--w: 53%; --d: 0.05s"></span></span>
+                <b>1 950 DH</b>
+              </div>
+              <div class="bar">
+                <span class="bar__label">Salaires</span>
+                <span class="bar__track"><span class="bar__fill bar__fill--blue" style="--w: 38%; --d: 0.15s"></span></span>
+                <b>1 400 DH</b>
+              </div>
+              <div class="bar">
+                <span class="bar__label">Transport</span>
+                <span class="bar__track"><span class="bar__fill" style="--w: 4%; --d: 0.25s"></span></span>
+                <b>144 DH</b>
+              </div>
+              <div class="bar">
+                <span class="bar__label">Divers</span>
+                <span class="bar__track"><span class="bar__fill bar__fill--grey" style="--w: 4%; --d: 0.35s"></span></span>
+                <b>130 DH</b>
+              </div>
+            </div>
+            <p class="fine">Exemple de répartition sur un mois d'activité.</p>
+          </div>
+          <div class="split__media reveal" style="--delay: 0.1s">
+            <div class="phone phone--flat">
+              <div class="phone__screen">
+                <img
+                  src="assets/bilan.png"
+                  alt="Écran Bilan de Caisse Claire avec bénéfice, marge et graphique des six derniers mois"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split split--reverse" id="credits">
+        <div class="wrap split__grid">
+          <div class="split__copy reveal">
+            <p class="kicker">Les crédits</p>
+            <h2>Savez enfin qui vous doit quoi.</h2>
+            <p class="lede">
+              Le carnet de crédits, en clair : le solde de chaque client, l'âge de la
+              dette, et une relance prête à partir. Plus besoin de feuilleter un cahier
+              pour savoir qui relancer.
+            </p>
+            <ul class="list">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Le solde de chaque client, âgé automatiquement.
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Une alerte au-delà de 30 jours de retard.
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Relance WhatsApp pré-remplie, ou appel direct.
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Encaissement partiel ou total, imputé sans recalcul.
+              </li>
+            </ul>
+          </div>
+          <div class="split__media reveal" style="--delay: 0.1s">
+            <div class="phone phone--flat">
+              <div class="phone__screen">
+                <img
+                  src="assets/credits.png"
+                  alt="Écran Crédits de Caisse Claire listant les clients et les sommes à encaisser"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="chat" aria-hidden="true">
+              <p class="chat__title">
+                <svg class="icon"><use href="#i-whatsapp" /></svg>
+                Relance WhatsApp
+              </p>
+              <p class="chat__msg">
+                Bonjour Youssef, il vous reste 300 DH à régler. Merci ! — Épicerie Al Amal
+              </p>
+              <p class="chat__meta"><span>Youssef M.</span><span>32 jours</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section split" id="cloture">
+        <div class="wrap split__grid">
+          <div class="split__copy reveal">
+            <p class="kicker">La clôture</p>
+            <h2>La caisse tombe juste, chaque soir.</h2>
+            <p class="lede">
+              Le montant attendu part de la dernière clôture, y ajoute les mouvements en
+              espèces et rien d'autre. Vous comptez, l'écart s'affiche. Si la caisse a
+              manqué, vous le savez le jour même — pas à la fin du mois.
+            </p>
+            <ul class="list">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Attendu calculé depuis la dernière clôture.
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Écart automatique entre attendu et compté.
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-check" /></svg>
+                Historique des clôtures et des manques.
+              </li>
+            </ul>
+          </div>
+          <div class="split__media reveal" style="--delay: 0.1s">
+            <div class="phone phone--flat">
+              <div class="phone__screen">
+                <img
+                  src="assets/cloture.png"
+                  alt="Écran de clôture de caisse avec montant attendu, compté et écart"
+                  width="1080"
+                  height="1920"
+                  loading="lazy"
+                />
+              </div>
+            </div>
+            <div class="cash" aria-hidden="true">
+              <p class="cash__title">
+                <span class="cash__dot"></span>
+                Clôture du soir
+              </p>
+              <div class="cash__row"><span>Attendu en caisse</span><b>1 240 DH</b></div>
+              <div class="cash__row"><span>Compté</span><b>1 240 DH</b></div>
+              <div class="cash__row cash__row--diff"><span>Écart</span><b>0 DH</b></div>
+              <p class="cash__note">Caisse équilibrée. Bien joué.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="confidentialite">
+        <div class="wrap">
+          <div class="privacy">
+            <span class="privacy__glow" aria-hidden="true"></span>
+            <div class="privacy__grid">
+              <div class="reveal">
+                <p class="kicker kicker--light">Confidentialité</p>
+                <h2>Vos chiffres restent vos chiffres.</h2>
+                <p class="privacy__lede">
+                  Par défaut, tout reste sur votre téléphone, dans l'espace privé de
+                  l'application. Le compte est facultatif : si vous l'activez, votre
+                  sauvegarde est envoyée chez notre hébergeur Supabase, uniquement pour
+                  retrouver vos données sur un autre appareil.
+                </p>
+                <div class="privacy__points">
+                  <div class="privacy__point">
+                    <svg class="icon" aria-hidden="true"><use href="#i-offline" /></svg>
+                    Aucune donnée envoyée sans votre accord
+                  </div>
+                  <div class="privacy__point">
+                    <svg class="icon" aria-hidden="true"><use href="#i-trash" /></svg>
+                    Effacement total depuis les réglages
+                  </div>
+                  <div class="privacy__point">
+                    <svg class="icon" aria-hidden="true"><use href="#i-phone" /></svg>
+                    Reçus photo stockés localement, jamais transmis
+                  </div>
+                </div>
+                <a class="btn btn--light" href="confidentialite.html">
+                  Lire la politique de confidentialité
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+                </a>
+              </div>
+              <div class="vault reveal" style="--delay: 0.1s" aria-hidden="true">
+                <span class="vault__ring"></span>
+                <span class="vault__core"><svg class="icon"><use href="#i-lock" /></svg></span>
+                <span class="vault__chip vault__chip--1">Local par défaut</span>
+                <span class="vault__chip vault__chip--2">Compte facultatif</span>
+                <span class="vault__chip vault__chip--3">Tout effaçable</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta" id="telecharger">
+        <div class="wrap">
+          <div class="cta__box reveal">
+            <span class="cta__glow" aria-hidden="true"></span>
+            <p class="kicker kicker--light">Télécharger</p>
+            <h2>Ce soir, sachez combien vous avez vraiment gagné.</h2>
+            <p class="cta__lede">
+              Caisse Claire se télécharge directement, sans passer par le Play Store.
+              Gratuit, sans compte obligatoire, sans publicité.
+            </p>
+            <div class="cta__actions">
+              <a class="btn btn--light" href="Caisse-Claire-1.1.0.apk" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-down" /></svg>
+                Télécharger l'APK (31 Mo)
+              </a>
+              <a class="btn btn--ghost-light" href="confidentialite.html">
+                Politique de confidentialité
+              </a>
+            </div>
+
+            <ol class="install">
+              <li class="install__step">
+                <span class="install__num">1</span>
+                <span>Téléchargez le fichier <b>.apk</b> sur votre téléphone Android.</span>
+              </li>
+              <li class="install__step">
+                <span class="install__num">2</span>
+                <span>Ouvrez-le et autorisez « Installer des applis inconnues » pour votre navigateur ou votre gestionnaire de fichiers.</span>
+              </li>
+              <li class="install__step">
+                <span class="install__num">3</span>
+                <span>Lancez Caisse Claire, choisissez <b>Commerce</b> ou <b>Personnel</b> — c'est prêt.</span>
+              </li>
+            </ol>
+
+            <p class="cta__fine">
+              Version 1.1.0 · Android 8 ou plus récent · arm64 · Gratuit, sans publicité
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#top">
+            <img src="assets/icon.png" width="32" height="32" alt="" loading="lazy" />
+            <span>Caisse <em>Claire</em></span>
+          </a>
+          <p>La caisse simple et honnête des petits commerçants.</p>
+        </div>
+        <nav class="footer__nav" aria-label="Liens de pied de page">
+          <a href="#fonctionnalites">Fonctionnalités</a>
+          <a href="#bilan">Le bilan</a>
+          <a href="#credits">Crédits</a>
+          <a href="#cloture">Clôture</a>
+          <a href="confidentialite.html">Confidentialité</a>
+        </nav>
+      </div>
+      <div class="wrap footer__bottom">
+        <small>© <span id="year">2026</span> Caisse Claire. Fait pour les commerçants.</small>
+        <small>Application Android · Données stockées sur votre téléphone · Compte facultatif</small>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
