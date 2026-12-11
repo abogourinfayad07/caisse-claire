@@ -20,10 +20,10 @@ serveur.
 ## Publier l'APK
 
 Le bouton « Télécharger l'application » pointe vers
-`site/Caisse-Claire-1.2.0.apk`. Après chaque build :
+`site/Caisse-Claire-1.2.1.apk`. Après chaque build :
 
 ```powershell
-Copy-Item dist\Caisse-Claire-1.2.0.apk site\ -Force
+Copy-Item dist\Caisse-Claire-1.2.1.apk site\ -Force
 ```
 
 Puis mettre à jour, si la version change, le nom du fichier et les mentions de
@@ -62,7 +62,7 @@ site/
 ├── styles.css                     # thème, animations, responsive
 ├── script.js                      # menu, reveals, compteurs, carrousel, parallaxe
 ├── confidentialite.html           # copie de store/privacy-policy.html + retour au site
-├── Caisse-Claire-1.2.0.apk        # APK proposé au téléchargement
+├── Caisse-Claire-1.2.1.apk        # APK proposé au téléchargement
 └── assets/
     ├── accueil.png                # captures issues de store/screenshots
     ├── bilan.png
