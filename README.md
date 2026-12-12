@@ -19,38 +19,60 @@ serveur.
 
 ## Publier l'APK
 
-Le bouton « Télécharger l'application » pointe vers
-`site/Caisse-Claire-1.2.1.apk`. Après chaque build :
+Les boutons « Télécharger l'application » pointent vers **GitHub Releases**
+(gratuit, sans limite de taille) :
 
-```powershell
-Copy-Item dist\Caisse-Claire-1.2.1.apk site\ -Force
+```
+https://github.com/abogourinfayad07/caisse-claire/releases/download/v<version>/Caisse-Claire-<version>.apk
 ```
 
-Puis mettre à jour, si la version change, le nom du fichier et les mentions de
-version dans `index.html` (boutons du hero, du menu et de la section
-« Télécharger »).
+L'APK pèse environ 32 Mo et n'est **pas** inclus dans le paquet du site : il
+est servi par GitHub Releases, sans limite de taille. Après chaque build,
+depuis la racine du projet :
+
+```powershell
+powershell -ExecutionPolicy Bypass -File tools\publish-netlify.ps1
+```
+
+Le script lit la version dans `index.html`, crée la release GitHub si besoin,
+réécrit les liens de téléchargement et produit `dist/caisse-claire-netlify.zip`.
+Mettre à jour le numéro de version dans `index.html` (boutons du hero, du menu
+et de la section « Télécharger ») à chaque release.
 
 L'APK est signé avec la clé de debug React Native : il s'installe en sideload,
 mais ne peut pas être publié sur Google Play. Voir `../README.md` pour un AAB de
 production.
 
-## Mettre en ligne
+## Mettre en ligne sur Netlify
+
+**Site public :** <https://caisse-claire-app.netlify.app/>.
+**Projet Netlify :** `caisse-claire-app` (badge Netlify désactivé, aucun
+bandeau ajouté aux pages).
+
+1. Lancer `tools\publish-netlify.ps1` (depuis la racine du projet).
+2. Ouvrir <https://app.netlify.com/projects/caisse-claire-app> et déposer
+   `dist/caisse-claire-netlify.zip` dans la zone « Déployer ».
+3. Vérifier la page, la politique de confidentialité et le bouton de
+   téléchargement.
+
+Netlify sert le site gratuitement (100 Go de bande passante par mois) et ne
+modifie pas le HTML. Le plan gratuit reste actif sans limite de durée.
+
+### Autres hébergements
 
 Le dossier `site/` est autonome : n'importe quel hébergement statique convient.
 
-- **GitHub Pages** : pousser le contenu de `site/` dans un dépôt public, activer
-  Pages, le site est servi à `https://<compte>.github.io/<dépôt>/`. L'APK étant
-  un fichier statique, le téléchargement fonctionne tel quel.
+- **GitHub Pages** (secours actuel) : pousser le contenu de `site/` dans un
+  dépôt public, activer Pages, le site est servi à
+  `https://abogourinfayad07.github.io/caisse-claire/`. Le téléchargement passe
+  par GitHub Releases.
 - **Netlify Drop** : glisser-déposer le dossier `site/` sur
   <https://app.netlify.com/drop>.
 - **Cloudflare Pages** : upload direct du dossier.
 - **Hébergement classique** : copier `site/` dans `public_html/`.
 
-Pensez à mettre à jour `og:image` et à ajouter une URL canonique si le site est
-hébergé à une adresse définitive.
-
-> GitHub Pages sert les fichiers `.apk` en `application/octet-stream` ; le
-> navigateur les télécharge, ce qui est le comportement voulu. Certains
+> Sur GitHub Pages, l'APK de secours est servi en `application/octet-stream` :
+> le navigateur le télécharge, ce qui est le comportement voulu. Certains
 > navigateurs Android affichent un avertissement sur le type de fichier :
 > c'est normal pour une application installée hors Play Store.
 
@@ -62,7 +84,7 @@ site/
 ├── styles.css                     # thème, animations, responsive
 ├── script.js                      # menu, reveals, compteurs, carrousel, parallaxe
 ├── confidentialite.html           # copie de store/privacy-policy.html + retour au site
-├── Caisse-Claire-1.2.1.apk        # APK proposé au téléchargement
+├── Caisse-Claire-1.2.1.apk        # copie de secours (exclue du paquet Netlify)
 └── assets/
     ├── accueil.png                # captures issues de store/screenshots
     ├── bilan.png
