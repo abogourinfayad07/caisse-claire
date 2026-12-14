@@ -85,7 +85,7 @@ site/
 ├── script.js                      # menu, reveals, compteurs, carrousel, parallaxe
 ├── confidentialite.html           # copie de store/privacy-policy.html + retour au site
 ├── version.json                   # manifeste de mise à jour de l'app (généré par le script)
-├── Caisse-Claire-1.3.0.apk        # copie de secours (exclue du paquet Netlify)
+├── Caisse-Claire-1.4.0.apk        # copie de secours (exclue du paquet Netlify)
 └── assets/
     ├── accueil.png                # captures issues de store/screenshots
     ├── bilan.png

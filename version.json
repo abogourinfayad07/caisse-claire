@@ -1,11 +1,12 @@
 {
-    "version":  "1.3.0",
-    "versionCode":  5,
-    "apkUrl":  "https://github.com/abogourinfayad07/caisse-claire/releases/download/v1.3.0/Caisse-Claire-1.3.0.apk",
-    "sizeBytes":  33318555,
+    "version":  "1.4.0",
+    "versionCode":  6,
+    "apkUrl":  "https://github.com/abogourinfayad07/caisse-claire/releases/download/v1.4.0/Caisse-Claire-1.4.0.apk",
+    "sizeBytes":  33327107,
     "publishedAt":  "2026-12-14",
     "notes":  [
-                  "Détection automatique des nouvelles versions et installation depuis l’application.",
-                  "Corrections de bugs et améliorations de stabilité."
+                  "Édition des fêtes : bandeau Joyeuses fêtes, flocons et couleurs de décembre.",
+                  "Désactivable à tout moment dans Réglages → Ambiance des fêtes.",
+                  "Recherche des mises à jour renforcée, avec un site de secours."
               ]
 }
